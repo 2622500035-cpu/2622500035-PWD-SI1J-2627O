@@ -19,8 +19,8 @@ dipisah koma, contohnya `HTML, CSS`. Ini penyederhanaan untuk
 pembelajaran, bukan bentuk normalisasi basis data yang ideal.
 
 ## Rancangan Tabel
-- Basis data: `db_pwd_2622500051`
-- Tabel: `tbl_kontak_2622500051`
+- Basis data: `db_pwd_2622500035`
+- Tabel: `tbl_kontak_2622500035`
 
 | No | Atribut | Tipe Data | Ketentuan |
 |---|---|---|---|
@@ -41,9 +41,9 @@ pembelajaran, bukan bentuk normalisasi basis data yang ideal.
 | Basis data dan tabel dibuat | Berhasil, tabel memiliki 9 kolom |
 | Struktur tabel (tab Structure) | Sesuai rancangan, id PRIMARY dan AUTO_INCREMENT |
 | Data awal (tab Browse) | 5 baris data tersimpan |
-| Ekspor SQL (Quick, format SQL) | Berhasil, berkas `db_pwd_2622500051.sql` ada di folder pertemuan-10 |
+| Ekspor SQL (Quick, format SQL) | Berhasil, berkas `db_pwd_2622500035.sql` ada di folder pertemuan-10 |
 | Pemeriksaan berkas SQL | CREATE TABLE dan INSERT INTO tercantum, sesuai dengan tampilan Browse |
-| Aplikasi dibuka di localhost | Berhasil, halaman tampil di http://localhost:8000/index.php lengkap dengan foto, gaya CSS, dan script.js (PHP 8.1.10) |
+| Aplikasi dibuka di localhost | Berhasil, halaman tampil di http://localhost/pwd/2627O/SI1J/2622500035-PWD-2627O-SI1J-2627O/pertemuan-10/index.php lengkap dengan foto, gaya CSS, dan script.js (PHP 8.1.10) |
 | Formulir Kontak | Berhasil: formulir kosong menampilkan pesan kesalahan berwarna merah; setelah diisi lengkap, data tampil di bawah formulir dan tetap tampil setelah di-refresh; pengiriman berikutnya menggantikan data sebelumnya (disimpan di session, belum ke MySQL) |
 | Git status | Folder `mysql-8` tidak lagi muncul setelah ditambahkan ke `.gitignore` |
 
@@ -62,7 +62,7 @@ pembelajaran, bukan bentuk normalisasi basis data yang ideal.
 - Halaman aplikasi sempat menampilkan 404 Not Found karena folder proyek
   berada di luar folder www Laragon.
 - Perintah `php` tidak dikenali di terminal VS Code. Diatasi dengan
-  menjalankan server bawaan PHP (`php -S localhost:8000`) dari terminal
+  menjalankan server bawaan PHP (`http://localhost/pwd/2627O/SI1J/2622500035-PWD-2627O-SI1J-2627O/pertemuan-10/index.php`) dari terminal
   Laragon di dalam folder pertemuan-10.
 
 ## Catatan
