@@ -1,7 +1,7 @@
 # Pertemuan 11 - Analisis Kebutuhan Data dan Dasar MySQL Satu Tabel
 
 Mata Kuliah: Pemrograman Web Dasar (IS205)
-NIM: 2622500051
+NIM: 2622500035
 Alamat uji: `http://localhost/pwd/2627O/SI1J/2622500035-PWD-2627O-SI1J-2627O/pertemuan-11/index.php`
 
 Ringkasan: aplikasi profil dari P10 dihubungkan ke MySQL menggunakan MySQLi. Data kontak diambil dari tabel `tbl_kontak_2622500035` dengan operasi READ (`SELECT`) dan ditampilkan di halaman web.
