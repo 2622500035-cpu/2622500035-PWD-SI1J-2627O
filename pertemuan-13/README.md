@@ -23,7 +23,7 @@ Catatan kendala: Tidak ada
 ## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
 
 *Lokasi direktori proyek:*
-C:\laragon\www\pwd\2622500051-PWD-SI1J-2526O\pertemuan-13\
+C:\laragon\www\pwd\2622500035-PWD-SI1J-2526O\pertemuan-13\
 
 *Hasil pemeriksaan struktur direktori:*
 
@@ -33,7 +33,7 @@ C:\laragon\www\pwd\2622500051-PWD-SI1J-2526O\pertemuan-13\
 - script.js: Tersedia
 - style.css: Tersedia
 - README.md: Tersedia
-- db_pwd_2622500051.sql: Tersedia
+- db_pwd_2622500035.sql: Tersedia
 - Direktori img/ dan berkas foto-profil.jpg: Tersedia
 
 *Hasil pemeriksaan layanan:*
@@ -42,7 +42,7 @@ C:\laragon\www\pwd\2622500051-PWD-SI1J-2526O\pertemuan-13\
 - MySQL: Berjalan
 
 *Alamat aplikasi P13:*
-http://localhost/pwd/2622500051-PWD-SI1J-2526O/pertemuan-13/index.php
+http://localhost/pwd/2622500035-PWD-SI1J-2526O/pertemuan-13/index.php
 
 *Hasil pengujian aplikasi:*
 
@@ -78,3 +78,24 @@ Hasil pemeriksaan:
 
 Catatan: Pemeriksaan struktur dilakukan melalui tab Structure di phpMyAdmin. Jumlah record bertambah menjadi 9 (ID 9) setelah pengujian pada tahap berikutnya.
 
+## D.3 Pengujian Tautan Edit dan Pengiriman Primary Key
+
+*Hasil pemeriksaan tautan Edit:*
+
+| ID Record | Tautan Edit | Parameter ID pada URL | Hasil |
+| --- | --- | --- | --- |
+| 1 | Dipilih | id=1 | Sesuai |
+| 8 | Dipilih | id=8 | Sesuai |
+
+*Contoh URL yang dihasilkan:*
+
+- Record ID 1: index.php?id=1#contact
+- Record ID 8: index.php?id=8#contact
+
+*Catatan hasil pengujian:*
+Setiap record memiliki tautan Edit. Parameter id pada URL sesuai dengan primary key record yang dipilih, dan tampilan diarahkan ke bagian formulir Kontak melalui #contact.
+
+*Status pengujian:* Berhasil
+
+*Catatan kendala:*
+Tidak ada
