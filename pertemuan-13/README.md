@@ -195,3 +195,34 @@ Sumber nilai formulir dibedakan antara data record hasil SELECT ($dataEdit) dan 
 
 *Catatan kendala:*
 Tidak ada
+
+## G.2 Pengolahan Data Minat untuk Checkbox
+
+*Kode pengolahan:*
+
+php
+$minatForm = $recordDitemukan
+    ? array_map("trim", explode(",", $dataEdit["minat"]))
+    : ($oldInput["minat"] ?? []);
+
+
+*Hasil pemeriksaan kode:*
+
+- Sumber data mode edit: $dataEdit["minat"]
+- Pemisah data: koma (,)
+- Fungsi pemisah teks: explode()
+- Fungsi penghapus spasi: array_map("trim", ...)
+- Sumber data mode tambah: $oldInput["minat"]
+
+*Contoh perubahan data:*
+
+Data teks: HTML, CSS
+Hasil larik: ["HTML", "CSS"]
+
+*Catatan hasil pemeriksaan:*
+Deklarasi $minatForm berada setelah deklarasi $nilaiForm. Data minat dari basis data berhasil diubah menjadi larik sehingga dapat diperiksa menggunakan in_array().
+
+*Status pemeriksaan:* Sesuai
+
+*Catatan kendala:*
+Tidak ada
