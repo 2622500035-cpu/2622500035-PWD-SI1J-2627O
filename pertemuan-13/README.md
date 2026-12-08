@@ -254,3 +254,35 @@ Kelima elemen menggunakan $nilaiForm dan tetap memakai bersihkan() sebelum nilai
 
 *Catatan kendala:*
 Tidak ada
+
+## G.4 Pengujian Prefill Radio, Checkbox, dan Select
+
+*Data pilihan pada record yang diuji:*
+
+- ID record: 9
+- Jenis pesan: Pertanyaan
+- Minat: HTML, CSS
+- Program studi: Sistem Informasi
+
+*Hasil pemeriksaan formulir edit:*
+
+| Elemen | Data pada record | Hasil tampilan |
+| --- | --- | --- |
+| Radio jenis pesan | pertanyaan | Sesuai |
+| Checkbox HTML | Dipilih | Sesuai |
+| Checkbox CSS | Dipilih | Sesuai |
+| Select program studi | SI | Sesuai |
+
+*Pemeriksaan formulir tambah:*
+
+- Radio jenis pesan: Sesuai
+- Checkbox minat: Sesuai
+- Select program studi: Sesuai
+
+*Catatan hasil pengujian:*
+Pilihan yang ditampilkan pada formulir edit sesuai dengan data record. Mekanisme old input pada formulir tambah tetap berfungsi.
+
+*Status pengujian:* Berhasil
+
+*Catatan kendala:*
+Tidak ada
