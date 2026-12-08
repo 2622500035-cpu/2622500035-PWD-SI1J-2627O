@@ -131,7 +131,7 @@ Tidak ada
 Kueri yang digunakan untuk mengambil satu record berdasarkan primary key:
 
 sql
-SELECT * FROM tbl_kontak_2622500051 WHERE id = ?
+SELECT * FROM tbl_kontak_2622500035 WHERE id = ?
 
 
 ### 2. Penggunaan MySQLi Prepared Statement
@@ -166,6 +166,32 @@ SELECT * FROM tbl_kontak_2622500051 WHERE id = ?
 Aplikasi berhasil mengambil record berdasarkan ID dan menampilkan pesan yang sesuai ketika record tidak ditemukan.
 
 *Status pengujian:* Berhasil
+
+*Catatan kendala:*
+Tidak ada
+
+## G.1 Penentuan Sumber Nilai Formulir
+
+*Variabel yang digunakan:*
+
+| Variabel | Fungsi |
+| --- | --- |
+| $modeEdit | Menentukan apakah URL memuat parameter id |
+| $recordDitemukan | Menentukan apakah record berhasil diperoleh melalui SELECT |
+| $nilaiForm | Menentukan sumber nilai awal formulir |
+| $oldInput | Mempertahankan masukan sebelumnya pada formulir tambah |
+
+*Hasil pemeriksaan kode:*
+
+- Kode pengambilan $oldInput dari session: Tetap tersedia
+- Deklarasi $modeEdit: Sesuai
+- Deklarasi $recordDitemukan: Sesuai
+- Penentuan $nilaiForm: Sesuai
+
+*Catatan hasil pemeriksaan:*
+Sumber nilai formulir dibedakan antara data record hasil SELECT ($dataEdit) dan old input dari proses CREATE ($oldInput). Kode pengambilan $oldInput dari session pada P12 tetap dipertahankan.
+
+*Status pemeriksaan:* Sesuai
 
 *Catatan kendala:*
 Tidak ada
